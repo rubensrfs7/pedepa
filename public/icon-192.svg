@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="pedePaGrad192" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EAB308" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#pedePaGrad192)" />
+  <rect x="28" y="28" width="136" height="136" rx="28" fill="#FFFFFF" opacity="0.96" />
+  <path d="M68 68 C68 52 80 40 96 40 C112 40 124 52 124 68" fill="none" stroke="#D97706" stroke-width="10" stroke-linecap="round" />
+  <path d="M54 68 L138 68 L130 142 C129 148 124 152 118 152 L74 152 C68 152 63 148 62 142 Z" fill="#F59E0B" />
+  <path d="M78 98 Q96 114 114 98" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <circle cx="82" cy="85" r="4" fill="#FFFFFF" />
+  <circle cx="110" cy="85" r="4" fill="#FFFFFF" />
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pedePaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EAB308" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#pedePaGrad)" />
+  <!-- Inner White Shield/Plate Container -->
+  <rect x="76" y="76" width="360" height="360" rx="72" fill="#FFFFFF" filter="url(#shadow)" opacity="0.96" />
+  <!-- Shopping Bag / Delivery Icon -->
+  <path d="M180 180 C180 138 214 104 256 104 C298 104 332 138 332 180" fill="none" stroke="#D97706" stroke-width="24" stroke-linecap="round" />
+  <path d="M144 180 L368 180 L348 376 C346 392 332 404 316 404 L196 404 C180 404 166 392 164 376 Z" fill="#F59E0B" />
+  <!-- Smiling / Speed Swoosh -->
+  <path d="M208 260 Q256 304 304 260" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" />
+  <circle cx="216" cy="224" r="10" fill="#FFFFFF" />
+  <circle cx="296" cy="224" r="10" fill="#FFFFFF" />
+</svg>
