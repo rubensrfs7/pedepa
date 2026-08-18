@@ -1,0 +1,6 @@
+{
+  "name": "Pedepá",
+  "description": "App de delivery de comida e lanches estilo iFood",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
